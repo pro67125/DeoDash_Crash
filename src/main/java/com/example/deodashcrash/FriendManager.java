@@ -1,0 +1,3 @@
+package com.example.deodashcrash;
+import java.util.*;
+public class FriendManager { private static final Set<String> FRIENDS=new HashSet<>(); public static boolean isFriend(String n){return FRIENDS.contains(n.toLowerCase(Locale.ROOT));} public static void toggle(String n){String s=n.toLowerCase(Locale.ROOT);if(!FRIENDS.add(s))FRIENDS.remove(s);ConfigManager.save();} public static Set<String> getFriends(){return Collections.unmodifiableSet(FRIENDS);} public static void clear(){FRIENDS.clear();ConfigManager.save();} static void clearWithoutSave(){FRIENDS.clear();} static void addLoaded(String n){FRIENDS.add(n.toLowerCase(Locale.ROOT));} }

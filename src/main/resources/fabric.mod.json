@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "deodashcrash",
+  "version": "1.0.0",
+  "name": "DeoDash_Crash",
+  "description": "DeoDash_Crash client",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": {"client": ["com.example.deodashcrash.DeoDashCrash"]},
+  "depends": {"fabricloader": ">=0.15.0", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*"}
+}
